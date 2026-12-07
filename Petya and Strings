@@ -1,0 +1,13 @@
+gift1=input()
+gift2=input()
+for i in range(len(gift1)):
+    if gift1[i].lower() < gift2[i].lower():
+        print(-1)
+        gift1=1
+        break
+    elif gift1[i].lower() > gift2[i].lower():
+        print(1)
+        gift1=1
+        break
+if gift1!=1:
+    print(0)
