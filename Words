@@ -1,0 +1,11 @@
+s=input()
+u=l=0
+for i in s:
+    if i == i.upper():
+        u+=1
+    else:
+        l+=1
+if l>=u:
+   print(s.lower())
+else:
+    print(s.upper())
