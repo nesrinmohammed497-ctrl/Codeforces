@@ -1,0 +1,14 @@
+t=int(input())
+for _ in range (t):
+    a=input()
+    s= ''
+    l=0
+    while l<len(a)-1:
+        if a[l]==a[l+1]:
+            s+=a[l] 
+            l+=2
+        else:
+            s+=a[l]
+            l+=1
+    s+=a[len(a)-1]    
+    print (s)
