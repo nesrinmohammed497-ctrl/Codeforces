@@ -1,0 +1,9 @@
+t=int (input())
+person = n = 0
+for _ in range(t):
+    a=list(map(int,input().split()))
+    person+=a[1]
+    person-=a[0]
+    n=max(n,person)
+
+print (n)
