@@ -1,0 +1,8 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    num=input()
+    if '2026' not in num and '2025' in num :
+        print(1)
+    else:
+        print (0)
