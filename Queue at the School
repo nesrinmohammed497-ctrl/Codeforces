@@ -1,0 +1,6 @@
+n,t=input().split()
+a=input()
+for i in range (int(t)):
+    if "BG" in a:
+        a=a.replace("BG","GB")
+print(a)
