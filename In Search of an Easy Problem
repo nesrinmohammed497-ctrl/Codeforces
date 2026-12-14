@@ -1,0 +1,6 @@
+n=int(input())
+result=list(map(int, input().split()))
+if 1 in result:
+    print("HARD")
+else:
+    print("EASY")
