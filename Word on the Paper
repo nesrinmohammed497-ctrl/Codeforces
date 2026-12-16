@@ -1,0 +1,7 @@
+t=int(input())
+for _ in range(t):
+    y=[]
+    for i in range(8):
+        n=input()
+        y.append(n.replace('.',''))
+    print(''.join(y))
