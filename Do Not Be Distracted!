@@ -1,0 +1,13 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    s=input().strip()
+    p=[s[0]]
+    for i in range(1,n):
+        if s[i-1] != s[i]:
+            p.append(s[i])
+    if len(set(s)) == len(p):
+        print("YES")
+    else:
+        print("NO")
+   
