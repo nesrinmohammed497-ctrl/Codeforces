@@ -1,0 +1,9 @@
+n=int(input())
+s=input().split()
+p=[]
+for i in range(n):
+    if s[i] in p:
+        p.remove(s[i])
+    p.append(s[i])
+print(len(p))
+print(' '.join(p))
