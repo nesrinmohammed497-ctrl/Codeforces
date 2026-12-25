@@ -1,0 +1,11 @@
+n,m=map(int,input().split())
+name=[]
+ip=[]
+for _ in range(n+m):
+    x , y = map(str , input().split())
+    for i in range(len(ip)):
+        if  y[:-1] == ip[i]:
+            print(x + ' ' + y + " #" + name[i])
+    name.append(x)
+    ip.append(y)
+
