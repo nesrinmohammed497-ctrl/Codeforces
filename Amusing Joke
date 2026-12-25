@@ -1,0 +1,9 @@
+a=input()
+b=input()
+c=input()
+s=sorted(a+b)
+c=sorted(c)
+if s==c:
+    print("YES")
+else:
+    print("NO")
